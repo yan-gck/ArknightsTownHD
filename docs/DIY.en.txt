@@ -1,0 +1,59 @@
+Arknights Town HD v0.4.1 | Custom portraits and dialogue
+
+Open CharacterEditor.exe. Select an NPC on the left and choose 普通 (normal)
+or 微光 (Shimmer). Press Ctrl+D. Each appearance has its own local files.
+You can change the portrait, the text or both. No audio files are needed.
+
+Import with the editor
+
+  导入立绘       Import a PNG portrait.
+  导入文本       Import a JSON file. Try dialogue.example.en.json.
+  打开模板目录   Open this appearance's folder for manual edits.
+  重新加载       Reload after you edit or move files by hand.
+  完成           Return to the main editor.
+
+Imports copy your file into the selected folder and give it the required
+name. For manual edits, use portrait.png and dialogue.json exactly. Check for
+hidden .txt extensions. For example, the Guide uses Custom\22_normal and
+Custom\22_shimmer inside ArknightsHD_GPU. Example files stay inactive until
+you import them or copy one to dialogue.json.
+
+Portrait
+
+Use a genuine PNG up to 16 MiB and 4096 pixels per side. Transparency is
+supported. A long edge of 1024 to 2048 pixels works well. This changes the
+conversation portrait and editor preview. The animated body stays the same.
+Drag the crop box in the main editor and adjust 头像取景范围 (crop size).
+Press Ctrl+S to save the crop, display name and body settings. The running
+HD client usually picks up saved changes within a second.
+
+Dialogue
+
+Save a UTF-8 JSON object up to 64 KiB. Include at least one field. Field names
+are case-sensitive. Use double quotes and plain text. Avoid empty strings,
+line breaks, control characters and square brackets inside strings.
+
+  name        Display name, up to 24 characters. To use the file's name,
+              clear any manual name in the main editor and press Ctrl+S.
+  story       Up to 64 characters. Plays after the daytime greetings.
+  day         Daytime greetings
+  night       Nighttime greetings
+  rain        Rainy greetings
+  bloodMoon   Blood Moon greetings
+
+Each greeting field takes an array of 1 to 12 lines, up to 48 characters
+per line. Blood Moon takes priority over rain, then night, then day.
+
+The built-in stories and greetings are in Simplified Chinese. Other game
+languages keep vanilla greetings until you add a story or greeting for that
+appearance. Missing fields then fall back to built-in text. Fill in story
+and all four greeting fields for English throughout the rotation. Special
+quest and event messages can still use Terraria's own text.
+
+Restore or back up
+
+Move either custom file out of the folder and click 重新加载 to undo that
+change. 恢复内置 (restore defaults) backs up both custom files as .bak files
+and restores built-in art and dialogue. Your manual crop, name and body
+settings remain. Back up Custom and settings.json before updating. These
+files stay on your computer and do not sync to other players.

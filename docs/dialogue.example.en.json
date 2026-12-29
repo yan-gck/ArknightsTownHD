@@ -1,0 +1,11 @@
+{
+  "name": "Pip",
+  "story": "I found a lit lamp deep in the mine. I still tend its flame.",
+  "day": [
+    "Turn east at the third lamp. That's home.",
+    "Take my lantern. Tell me what you find."
+  ],
+  "night": ["I left the porch light on for you."],
+  "rain": ["The wick is damp. May I borrow your torch?"],
+  "bloodMoon": ["Knock three times, then once more. Got it?"]
+}

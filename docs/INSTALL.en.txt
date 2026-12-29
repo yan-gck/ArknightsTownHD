@@ -1,0 +1,60 @@
+Arknights Town HD v0.4.1 for vanilla Terraria on Windows
+
+You need the Steam edition of Terraria. This release was tested on 1.4.6.2.
+The launcher also recognizes 1.4.5.8 and stops on other versions. The game
+itself is not included. You do not need tModLoader or a Workshop subscription.
+
+Install both ZIPs
+
+1. Download both files from the same release.
+
+   ArknightsTownHD-v0.4.1-1-Client.zip   Launcher, editor, settings and DDS textures
+   ArknightsTownHD-v0.4.1-2-Art.zip      PNG animation sheets and portraits
+
+2. Right-click the first ZIP in File Explorer and choose Extract All.
+   Set the destination to a writable folder such as C:\Games\TownHD.
+   Repeat for the second ZIP, entering the exact same destination.
+   Replace the different folder names Windows suggests for each ZIP.
+   Merge the ArknightsHD_GPU folders if prompted. Keep the files outside
+   Terraria's installation folder and ResourcePacks.
+
+3. Check that one ArknightsHD_GPU folder contains all of these entries.
+
+   ArknightsTownHD.exe
+   CharacterEditor.exe
+   game-path.txt
+   Assets\GPU\
+   Assets\Compact\
+   Assets\Portraits\
+
+   If the editor has blank previews, check that the two PNG folders above
+   are beside GPU. Extract the Art ZIP again to the same parent if needed.
+
+Launch the HD client
+
+1. In Steam, right-click Terraria and choose Manage > Browse local files.
+   Copy the folder path from the address bar. It must contain Terraria.exe.
+2. Open game-path.txt in Notepad. Replace all text with the folder path
+   alone, without quotes or the filename. For example,
+   D:\SteamLibrary\steamapps\common\Terraria
+3. Save and exit Terraria. Keep Steam running and open ArknightsTownHD.exe.
+   On first launch it creates a patched copy in Runtime and links to the
+   installed game assets. The Steam executable stays unchanged. Both ways
+   of starting the game use your usual players and worlds.
+4. Use ArknightsTownHD.exe each time you want HD visuals. Talk to the Guide
+   in normal form to see Amiya in her new outfit. To play vanilla again,
+   exit the HD client and launch Terraria directly from Steam.
+
+Customize, update or remove
+
+Open CharacterEditor.exe to adjust size, position, speed, name and portrait
+crop. The editor uses Chinese labels. Press Ctrl+S to save or Ctrl+D for
+custom portraits and dialogue. See DIY.en.txt for translations and examples.
+
+Before updating, close the client and editor. Back up Custom and settings.json.
+Extract both new ZIPs into a fresh folder, set game-path.txt again and restore
+your backups. If Terraria moves, use a fresh installation of the HD client
+so its Runtime link points to the new game folder.
+
+To uninstall, close both programs, keep your backups and remove the extracted
+ArknightsHD_GPU folder. Leave the Steam installation and game saves in place.
